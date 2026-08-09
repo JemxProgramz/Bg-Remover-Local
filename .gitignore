@@ -1,0 +1,45 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Jemx runtime caches and downloaded models
+.u2net/
+.numba_cache/
+*.onnx
+
+# Local inputs and generated outputs
+input.*
+output.*
+output_*
+*_transparent.png
+*_enhanced.png
+*_studio.png
+*_2x.png
+*_4x.png
+
+# Local configuration and logs
+.jemx_*
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

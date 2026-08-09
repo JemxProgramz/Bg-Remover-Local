@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jemx-bg"
+version = "2.1.0"
+description = "Memory-aware GPU background removal and image enhancement for Windows"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Jemx" }]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+    "rembg==2.0.78",
+    "Pillow==12.1.1",
+    "rich==15.0.0",
+]
+
+[project.optional-dependencies]
+cpu = ["onnxruntime==1.28.0"]
+gpu = [
+    "onnxruntime-gpu==1.28.0",
+    "nvidia-cublas==13.6.0.2",
+    "nvidia-cuda-runtime==13.3.29",
+    "nvidia-cudnn-cu13==9.24.0.43",
+    "nvidia-cufft==12.3.0.29",
+    "nvidia-curand==10.4.3.29",
+    "sympy==1.14.0",
+]
+
+[project.scripts]
+jemx-bg = "jemx_bg.cli:entrypoint"
+
+[tool.setuptools.packages.find]
+include = ["jemx_bg*"]
