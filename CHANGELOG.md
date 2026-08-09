@@ -8,7 +8,7 @@
 - Added controlled CUDA OOM fallback to Balanced.
 - Added immediate ONNX session release after extraction.
 - Added package metadata and the `jemx-bg` console command.
-- Added Windows CI, architecture documentation, and repository hygiene rules.
+- Added architecture documentation and repository hygiene rules.
 - Added automatic terminal clearing between menu views with a `--no-clear` override.
 
 ## 2.0.0

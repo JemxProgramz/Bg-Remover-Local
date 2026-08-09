@@ -175,7 +175,6 @@ The cache is ignored by Git. Enhancement-only jobs do not load an ONNX model.
 |   |-- runtime.py      CUDA detection and ONNX memory controls
 |   `-- ui.py           Rich UI and Windows file dialogs
 |-- docs/               Architecture and GPU memory documentation
-|-- .github/workflows/  Windows CPU CI
 |-- pyproject.toml      Package metadata and console entry point
 |-- requirements.txt    GPU installation target
 |-- remove_bg.py        Backward-compatible launcher
@@ -194,8 +193,6 @@ python -m compileall -q jemx_bg remove_bg.py
 python -m jemx_bg --help
 python remove_bg.py --help
 ```
-
-GitHub Actions runs these checks on Windows with Python 3.11 and 3.13. The workflow uses the current official major releases of [actions/checkout](https://github.com/actions/checkout) and [actions/setup-python](https://github.com/actions/setup-python).
 
 ## Troubleshooting
 
